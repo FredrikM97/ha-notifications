@@ -18,7 +18,7 @@
     "package:hacs": "npm run build && sh scripts/package_hacs.sh"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@mdi/js": "^7.4.47",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/user-event": "^14.6.13",
@@ -27,7 +27,7 @@
     "home-assistant-js-websocket": "^9.9.0",
     "lit": "^3.3.3",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "yaml": "^2.9.1"
